@@ -1,0 +1,9 @@
+# Secrets - never commit
+.env
+*.key
+*.pem
+passwords.txt
+terraform.tfstate*
+
+# Python junk
+__pycache__/
