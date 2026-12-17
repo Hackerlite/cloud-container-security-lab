@@ -1,6 +1,6 @@
-# Week 7 – Cloud & Container Security
+# Cloud & Container Security Lab
 
-Hands-on work from Week 7 of my cybersecurity learning plan: containers, cloud identity (IAM), log analysis with Python, and keeping secrets out of Git.
+Hands-on security lab: containers, cloud identity (IAM), log analysis with Python, and keeping secrets out of Git.
 
 ## What's inside
 
