@@ -1,0 +1,95 @@
+{
+  "Records": [
+    {
+      "eventTime": "2026-12-16T09:02:11Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "ap-south-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {"type": "IAMUser", "userName": "riya", "arn": "arn:aws:iam::123456789012:user/riya"},
+      "responseElements": {"ConsoleLogin": "Success"}
+    },
+    {
+      "eventTime": "2026-12-16T09:05:40Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "ap-south-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {"type": "IAMUser", "userName": "riya", "arn": "arn:aws:iam::123456789012:user/riya"}
+    },
+    {
+      "eventTime": "2026-12-16T09:30:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "ap-south-1",
+      "sourceIPAddress": "10.0.1.25",
+      "userIdentity": {"type": "AssumedRole", "arn": "arn:aws:sts::123456789012:assumed-role/ReportsReaderRole/i-0abc123"},
+      "requestParameters": {"bucketName": "company-reports", "key": "2026/q4-summary.pdf"}
+    },
+    {
+      "eventTime": "2026-12-16T23:41:05Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "ap-south-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {"type": "IAMUser", "userName": "admin", "arn": "arn:aws:iam::123456789012:user/admin"},
+      "responseElements": {"ConsoleLogin": "Failure"},
+      "errorMessage": "Failed authentication"
+    },
+    {
+      "eventTime": "2026-12-16T23:41:39Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "ap-south-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {"type": "IAMUser", "userName": "admin", "arn": "arn:aws:iam::123456789012:user/admin"},
+      "responseElements": {"ConsoleLogin": "Failure"},
+      "errorMessage": "Failed authentication"
+    },
+    {
+      "eventTime": "2026-12-16T23:42:20Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "ap-south-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {"type": "IAMUser", "userName": "admin", "arn": "arn:aws:iam::123456789012:user/admin"},
+      "responseElements": {"ConsoleLogin": "Success"}
+    },
+    {
+      "eventTime": "2026-12-16T23:44:02Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateUser",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {"type": "IAMUser", "userName": "admin", "arn": "arn:aws:iam::123456789012:user/admin"},
+      "requestParameters": {"userName": "backup-svc"}
+    },
+    {
+      "eventTime": "2026-12-16T23:44:30Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {"type": "IAMUser", "userName": "admin", "arn": "arn:aws:iam::123456789012:user/admin"},
+      "requestParameters": {"userName": "backup-svc", "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"}
+    },
+    {
+      "eventTime": "2026-12-16T23:46:15Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "PutBucketPolicy",
+      "awsRegion": "ap-south-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {"type": "IAMUser", "userName": "admin", "arn": "arn:aws:iam::123456789012:user/admin"},
+      "requestParameters": {"bucketName": "company-reports", "policy": "{\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":\"*\",\"Action\":\"s3:GetObject\",\"Resource\":\"arn:aws:s3:::company-reports/*\"}]}"}
+    },
+    {
+      "eventTime": "2026-12-16T23:47:50Z",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "eventName": "StopLogging",
+      "awsRegion": "ap-south-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {"type": "IAMUser", "userName": "admin", "arn": "arn:aws:iam::123456789012:user/admin"},
+      "requestParameters": {"name": "main-trail"}
+    }
+  ]
+}
